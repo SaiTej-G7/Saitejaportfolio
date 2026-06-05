@@ -1,0 +1,218 @@
+/* ================= FLOATING NAVBAR ================= */
+
+.floating-navbar {
+  width: 92%;
+  max-width: 1350px;
+
+  margin: auto;
+
+  top: 4px;
+  left: 0;
+  right: 0;
+
+  border-radius: 16px;
+
+  padding: 16px 24px;
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= GLASS STYLE ================= */
+
+.glass-navbar {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  transition: all 0.35s ease;
+}
+
+[data-theme="dark"] .glass-navbar {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ================= LOGO ================= */
+
+.logo-text {
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  font-family: "Inter", sans-serif;
+}
+
+.gradient-text {
+  font-size: 1.9rem;
+
+  background: linear-gradient(135deg, #007fff, #8f00ff, #ff1493);
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+[data-theme="dark"] .gradient-text {
+  text-shadow: 0 0 8px rgba(147, 51, 234, 0.35);
+}
+
+/* ================= NAV LINKS ================= */
+
+.glass-navbar .nav-link {
+  font-size: 1.2rem;
+  font-weight: 500;
+
+  margin-right: 22px;
+
+  color: var(--nav-text) !important;
+
+  position: relative;
+}
+
+.glass-navbar .nav-link::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -4px;
+
+  width: 0%;
+  height: 2px;
+
+  background: var(--primary);
+
+  transition: 0.3s;
+}
+
+.glass-navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.active-nav {
+  color: var(--primary) !important;
+}
+
+.active-nav::after {
+  width: 100% !important;
+}
+
+/* ================= NAVBAR SHRINK ================= */
+
+.navbar-shrink {
+  padding: 8px 16px !important;
+
+  transform: scale(0.97);
+}
+
+[data-theme="dark"] .navbar-shrink {
+  background: rgba(15, 23, 42, 0.85);
+}
+
+/* ================= THEME BUTTON ================= */
+
+.theme-toggle {
+  border: none;
+  background: transparent;
+
+  color: var(--nav-text);
+
+  cursor: pointer;
+
+  margin-right: 10px;
+
+  transition: 0.2s;
+}
+
+.theme-toggle:hover {
+  transform: rotate(15deg);
+}
+
+/* ================= NAV CONTROLS ================= */
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ================= HAMBURGER FIX ================= */
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(0);
+}
+
+[data-theme="dark"] .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 992px) {
+  .glass-navbar .nav-link {
+    margin-right: 0;
+    padding: 12px 0;
+
+    text-align: center;
+  }
+
+  .nav-controls {
+    margin-left: auto;
+  }
+}
+
+
+/* ================= MOBILE NAVBAR FIX ================= */
+
+@media (max-width: 992px){
+
+/* keep container aligned */
+
+.navbar > .container{
+display:flex;
+align-items:right;
+}
+
+/* move theme toggle to right */
+
+.theme-toggle{
+margin-left:auto;
+margin-right:10px;
+}
+
+/* keep hamburger beside toggle */
+
+.navbar-toggler{
+margin-left:0;
+}
+
+/* ensure nav collapse takes full width */
+
+.navbar-collapse{
+width:100%;
+margin-top:10px;
+text-align:center;
+}
+
+}
+ 
+/* ================= scroll progessbar================= */
+.scroll-progress{
+position:fixed;
+top:0;
+left:0;
+height:3px;
+background:linear-gradient(90deg,#3d83f2,#ff1493);
+width:0%;
+z-index:9999;
+}

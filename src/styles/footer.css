@@ -1,0 +1,178 @@
+/* ================= FOOTER ================= */
+
+.footer {
+  padding: 16px 0 8px 0;
+
+  position: relative;
+
+  overflow: visible;
+
+  background: rgba(255, 255, 255, 0.55);
+
+  backdrop-filter: blur(18px);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* dark mode */
+
+[data-theme="dark"] .footer {
+  background: rgba(15, 23, 42, 0.65);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ================= ANIMATED DIVIDER ================= */
+
+.footer::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 45%; /* responsive width */
+
+  max-width: 600px;
+
+  height: 4px;
+
+  border-radius: 4px;
+
+  background: linear-gradient(
+    135deg,
+    transparent,
+    #007fff,
+    #8f00ff,
+    #ff1493,
+    transparent
+  );
+
+  background-size: 200%;
+
+  animation: footerDivider 6s linear infinite;
+}
+
+/* divider animation */
+
+@keyframes footerDivider {
+  0% {
+    background-position: 0%;
+  }
+
+  100% {
+    background-position: 200%;
+  }
+}
+
+/* ================= GRADIENT LIGHTING ================= */
+
+.footer::before {
+  content: "";
+
+  position: absolute;
+
+  width: 420px;
+  height: 120px;
+
+  background: linear-gradient(45deg, #3b82f6, #8b5cf6);
+
+  filter: blur(150px);
+
+  opacity: 0.12;
+
+  top: -180px;
+  left: -120px;
+
+  animation: footerGlow 14s ease-in-out infinite;
+}
+
+@keyframes footerGlow {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(30px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* ================= CONTENT ================= */
+
+.footer-content {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+  gap: 6px;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+/* ================= TAGLINE ================= */
+
+.footer-tagline {
+  font-size: 1rem;
+
+  font-weight: 500;
+
+  opacity: 0.9;
+
+  background: linear-gradient(90deg, #3b82f6, #06b6d4, #3b82f6);
+
+  background-size: 200%;
+
+  -webkit-background-clip: text;
+
+  color: transparent;
+
+  animation: taglineShimmer 6s linear infinite;
+}
+
+/* shimmer animation */
+
+@keyframes taglineShimmer {
+  0% {
+    background-position: 0%;
+  }
+
+  100% {
+    background-position: 200%;
+  }
+}
+
+/* ================= COPYRIGHT ================= */
+
+.footer-copy {
+  font-size: 0.9rem;
+
+  opacity: 0.75;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .footer::after {
+    width: 70%;
+  }
+
+  .footer-tagline {
+    font-size: 0.95rem;
+  }
+
+  .footer-copy {
+    font-size: 0.85rem;
+  }
+}
