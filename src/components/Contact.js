@@ -102,7 +102,7 @@ function Contact() {
                   <FaWhatsapp /> Click here to Chat with me
                 </a>
 
-                <a href="www.linkedin.com/in/sai-teja-gollapalli-538281215" target="_blank" rel="noreferrer">
+                <a href="https://www.linkedin.com/in/sai-teja-gollapalli-538281215" target="_blank" rel="noreferrer">
                   <FaLinkedin /> LinkedIn
                 </a>
 

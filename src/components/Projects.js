@@ -18,8 +18,8 @@ function Projects() {
             <ProjectCard
               title="Portfolio Builder"
               description="An animated portfolio platform featuring theme switching, responsive layouts, reusable components, and modern UI interactions."
-              github="#"
-              live="#"
+              github="https://github.com/SaiTej-G7/Saitejaportfolio"
+              live="https://saitejagtportfolio.vercel.app/"
             />
           </Col>
 

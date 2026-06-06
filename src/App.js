@@ -13,14 +13,14 @@ function App() {
     <>
       
         <Suspense fallback={<div>Portfolio loading</div>}>
-        <CustomCursor />
-      <CustomNavbar />
-          <Hero/>
-          <Skills/>
-          <Projects/>
-          <Contact/>
-          <Footer/>
-      </Suspense>
+           <CustomCursor />
+           <CustomNavbar />
+           <Hero/>
+           <Skills/>
+           <Projects/>
+           <Contact/>
+           <Footer/>
+        </Suspense>
     </>
   );
 }
