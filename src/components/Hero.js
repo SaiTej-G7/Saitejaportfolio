@@ -91,7 +91,7 @@ function Hero() {
 
             <div className="hero-buttons">
               <Button href="#projects" className="btn-primary-custom">View Projects</Button>
-              <Button href="/SaiTejGResume.pdf" download className="btn-outline-custom">Resume</Button>
+              <Button href="/CV_Saiteja.pdf" download className="btn-outline-custom">Resume</Button>
             </div>
           </Col>
 
